@@ -1,0 +1,69 @@
+BLOG POST 10: ANALYSIS RESULTS
+
+PROJECT DIRECTORY
+/Users/liyujing/Documents/AEDS6400/blogpost10_Applied_Machine_Learning 
+
+DATA SPLIT
+# A tibble: 2 × 2
+  Dataset  Observations
+  <chr>           <int>
+1 Training         2342
+2 Test              588
+
+TRAINING DATA SUMMARY
+# A tibble: 1 × 5
+  Observations Mean_price Median_price Minimum_price Maximum_price
+         <int>      <dbl>        <dbl>         <int>         <int>
+1         2342    180447.       160000         12789        755000
+
+BEST RANDOM FOREST PARAMETERS
+# A tibble: 1 × 3
+   mtry min_n .config        
+  <int> <int> <chr>          
+1     9     5 pre0_mod7_post0
+
+BEST XGBOOST PARAMETERS
+# A tibble: 1 × 4
+  trees tree_depth learn_rate .config         
+  <int>      <int>      <dbl> <chr>           
+1   600          4       0.03 pre0_mod09_post0
+
+CROSS-VALIDATION COMPARISON
+# A tibble: 3 × 3
+  Model             CV_RMSE    SE
+  <chr>               <dbl> <dbl>
+1 XGBoost            28117.  757.
+2 Random Forest      29434. 1255.
+3 Linear Regression  34706. 2267.
+
+MODEL SELECTED BEFORE TEST EVALUATION
+XGBoost 
+
+HELD-OUT TEST PERFORMANCE
+# A tibble: 3 × 6
+  Model               RMSE    MAE R_squared RMSE_improvement_pct Selected_by_CV
+  <chr>              <dbl>  <dbl>     <dbl>                <dbl> <lgl>         
+1 XGBoost           27836. 18354.     0.887                 21.9 TRUE          
+2 Random Forest     28900. 18508.     0.878                 18.9 FALSE         
+3 Linear Regression 35652. 22856.     0.814                  0   FALSE         
+
+PERMUTATION FEATURE IMPORTANCE
+# A tibble: 9 × 3
+  Feature       Mean_RMSE_increase SD_RMSE_increase
+  <chr>                      <dbl>            <dbl>
+1 Gr_Liv_Area               25317.            937. 
+2 Year_Built                22903.           1224. 
+3 Total_Bsmt_SF             14463.           1039. 
+4 Garage_Cars                6692.            375. 
+5 Neighborhood               5845.            559. 
+6 Overall_Cond               2305.            391. 
+7 Lot_Area                   2297.            308. 
+8 Central_Air                 209.             74.2
+9 Full_Bath                  -398.            457. 
+
+NOTES
+RMSE and MAE are measured in US dollars.
+R_squared uses yardstick::rsq_trad().
+Positive RMSE_improvement_pct indicates improvement
+relative to the linear regression benchmark.
+Feature importance is predictive, not causal.

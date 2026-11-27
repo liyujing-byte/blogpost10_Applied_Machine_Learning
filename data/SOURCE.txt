@@ -1,0 +1,13 @@
+Dataset: Ames Housing
+Accessed through modeldata::ames.
+Documentation:
+https://modeldata.tidymodels.org/reference/ames.html
+
+Reference:
+De Cock (2011). Ames, Iowa: Alternative to the Boston
+Housing Data as an End of Semester Regression Project.
+Journal of Statistics Education, 19(3).
+
+Outcome: Sale_Price, measured in US dollars.
+Overall_Cond represents overall condition, not overall quality.
+modeldata version: 1.6.0

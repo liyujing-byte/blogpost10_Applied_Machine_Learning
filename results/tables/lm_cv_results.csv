@@ -1,0 +1,4 @@
+.metric,.estimator,mean,n,std_err,.config
+mae,standard,21488.062914170638,5,694.6747880451248,pre0_mod0_post0
+rmse,standard,34705.917686279376,5,2267.2367712658283,pre0_mod0_post0
+rsq_trad,standard,0.8059739079856222,5,0.02117272786927501,pre0_mod0_post0

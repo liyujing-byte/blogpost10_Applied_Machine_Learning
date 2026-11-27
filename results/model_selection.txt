@@ -1,0 +1,5 @@
+Preferred model: XGBoost
+Selected before test evaluation.
+Selection criterion: lowest mean five-fold CV RMSE.
+CV tuning scores are not unbiased final performance estimates.
+Use the held-out test metrics for final performance reporting.

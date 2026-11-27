@@ -1,0 +1,11 @@
+Variable,Description
+Sale_Price,House sale price in US dollars; prediction target
+Gr_Liv_Area,Above-ground living area in square feet
+Lot_Area,Lot area in square feet
+Year_Built,Original construction year
+Overall_Cond,Overall condition rating
+Neighborhood,Neighborhood within Ames
+Total_Bsmt_SF,Total basement area in square feet
+Garage_Cars,Garage capacity in number of cars
+Full_Bath,Number of full bathrooms above ground
+Central_Air,Presence of central air conditioning
