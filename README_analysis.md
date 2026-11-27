@@ -53,4 +53,5 @@ it is not a confidence interval for population importance.
 No model is retuned after inspecting test-set results.
 
 ## Published blog
-Add the final published blog URL here.
+
+[My Tenth Blog Post: Predicting House Prices with Machine Learning](https://liyujing-byte.github.io/website/blog/posts/post10/)
